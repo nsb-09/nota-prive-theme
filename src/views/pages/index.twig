@@ -8,6 +8,28 @@
 {% extends "layouts.master" %}
 {% block content %}
     {% component home %}
+
+    {# Nota Privé: what a decant is. Static copy, no claims beyond the product notes. #}
+    <section class="nota-explainer" aria-labelledby="nota-explainer-title">
+        <div class="container">
+            <p class="nota-kicker">التقسيمة</p>
+            <h2 id="nota-explainer-title" class="nota-title">جرّب العطر قبل أن تختار حجمه الكامل</h2>
+            <div class="nota-explainer__grid">
+                <div class="nota-explainer__item">
+                    <h3>عينة 10 مل</h3>
+                    <p>عبوة زجاجية بمرشة تكفيك لعدة أيام من التجربة على بشرتك، وتحمل معك في الحقيبة بسهولة.</p>
+                </div>
+                <div class="nota-explainer__item">
+                    <h3>تُعبّأ من العطر نفسه</h3>
+                    <p>العينة معبأة من العطر الأصلي، وصورة العبوة الكاملة في صفحة المنتج للتعريف بالعطر فقط.</p>
+                </div>
+                <div class="nota-explainer__item">
+                    <h3>اكتشف قبل الالتزام</h3>
+                    <p>اختر التقسيمة التي تعجبك، وإذا أحببتها فالحجم الكامل خيار بعد التجربة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 {% endblock %}
 {% block scripts %}
     <script defer src="{{ 'home.js' | asset }}"></script>
