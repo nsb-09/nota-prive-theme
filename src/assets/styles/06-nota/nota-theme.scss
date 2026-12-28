@@ -96,3 +96,30 @@ h1, h2, h3, h4 {
 .s-block--tabs-produtcs {
   background-color: var(--nota-ivory) !important;
 }
+
+/* Product page: serif title, gold price, warm panels */
+h1.text-gray-800 {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  font-size: 34px;
+  line-height: 1.35;
+  color: var(--nota-ink) !important;
+}
+
+.total-price,
+.price_is_on_sale,
+.starting-or-normal-price .total-price {
+  color: var(--nota-gold-deep) !important;
+}
+
+.sticky-product-bar {
+  background-color: var(--nota-card, #FFFDF8) !important;
+  border: 1px solid var(--nota-line);
+  border-bottom: 0;
+}
+
+/* Cart: warm cards on ivory, sharp edges */
+.cart-item {
+  background-color: #FFFDF8 !important;
+  border: 1px solid var(--nota-line);
+  border-radius: 0 !important;
+}
