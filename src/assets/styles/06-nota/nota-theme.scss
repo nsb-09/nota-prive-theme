@@ -62,3 +62,37 @@ h1, h2, h3, h4 {
 .store-header a {
   transition: color .4s ease, opacity .4s ease;
 }
+
+/* Product cards: warm card on ivory, sharp edges, gentle lift on hover */
+.s-product-card-entry {
+  background-color: #FFFDF8 !important;
+  border: 1px solid var(--nota-line);
+  border-radius: 0 !important;
+}
+
+.s-product-card-entry:hover {
+  box-shadow: 0 24px 40px -30px rgba(58, 49, 41, .4) !important;
+  border-color: var(--nota-sand);
+}
+
+.s-product-card-image {
+  background: linear-gradient(180deg, #F7F0E3, #EFE4D1);
+}
+
+/* Home hero slider: cream surface with ink text, no black block */
+.s-block--hero-slider,
+.s-block--hero-slider .bg-dark {
+  background-color: var(--nota-cream) !important;
+}
+
+.s-block--hero-slider h1,
+.s-block--hero-slider h2,
+.s-block--hero-slider h3,
+.s-block--hero-slider p {
+  color: var(--nota-ink) !important;
+}
+
+/* Product tabs section: ivory instead of grey */
+.s-block--tabs-produtcs {
+  background-color: var(--nota-ivory) !important;
+}
