@@ -1,0 +1,64 @@
+/*
+ * Nota Privé — visual layer
+ * Minimal luxury: ivory, beige and warm gold. No black surfaces.
+ * Loaded last so it overrides the starter theme's defaults.
+ */
+
+:root {
+  --nota-ivory: #FAF6EE;
+  --nota-cream: #F3EBDD;
+  --nota-beige: #E9DECB;
+  --nota-sand: #CDBB9B;
+  --nota-gold: #B8965A;
+  --nota-gold-deep: #8C6D38;
+  --nota-ink: #3A3129;
+  --nota-muted: #7A6E62;
+  --nota-line: #E4D8C4;
+}
+
+body {
+  background-color: var(--nota-ivory) !important;
+  color: var(--nota-ink);
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+}
+
+/* Header: ivory bar, thin rule, no heavy shadow */
+.top-navbar {
+  background-color: var(--nota-cream) !important;
+  color: var(--nota-ink) !important;
+  border-bottom: 1px solid var(--nota-line);
+}
+
+.main-nav-container {
+  background-color: var(--nota-ivory) !important;
+  border-bottom: 1px solid var(--nota-line);
+  box-shadow: none !important;
+}
+
+/* Footer: beige, not black */
+.store-footer {
+  background-color: var(--nota-beige) !important;
+  color: var(--nota-ink) !important;
+  margin-top: 0 !important;
+}
+
+.store-footer__inner {
+  background-color: var(--nota-beige) !important;
+  border-bottom-color: var(--nota-sand) !important;
+}
+
+.store-footer h3 {
+  color: var(--nota-ink);
+}
+
+.store-footer a:hover {
+  color: var(--nota-gold-deep);
+}
+
+/* Softer, more elegant hover on store links */
+.store-header a {
+  transition: color .4s ease, opacity .4s ease;
+}
